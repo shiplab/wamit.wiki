@@ -4,5 +4,5 @@ Hydroscripts is a set of python scripts to pre and post-processing [WAMIT](www.w
 
 # Topics
 
-* [Mesh manipulating (gdf_class.py)](GDF_manipulating)
+* [Mesh manipulating (gdf_class.py)](GDF-manipulating)
 
