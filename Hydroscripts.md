@@ -1,6 +1,6 @@
 Welcome to the Hydroscripts wiki!
 
-Hydroscripts is a set of python scripts to pre and post-processing [WAMIT](www.wamit.com) models.
+Hydroscripts is a set of python scripts to pre and post-processing [WAMIT](http://www.wamit.com) models.
 
 # Topics
 
