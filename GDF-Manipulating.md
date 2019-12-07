@@ -17,18 +17,26 @@ The command above loads a gdf file and creates
 
 ## Evaluate properties for a determined draft
 
-* `T`: new draft, if it is empty or greater than Depth it will be equal to depth.
-
 ```python
-ship.props(T)
+ship.props(T=[], KGn=[])
 ```
+
+Optional Inputs:
+* `T`: new draft, if it is empty or greater than Depth it will be equal to depth.
+* `KGn`: new KG, if it is empty it will be equal to original evaluated from mesh.
 
 ## Scale GDF
 
+```python
+ship.gdf_scale(Lf, Bf, Df, T=[], KGn=[])
+```
+
+Necessary inputs:
 * `Lf`: Final length
 * `Bf`: Final Beam
 * `Df`: Final Depth
 
-```python
-ship.gdf_scale(Lf, Bf, Df)
-```
+Optional inputs:
+* `T`: new draft, if it is empty or greater than Depth it will be equal to depth.
+* `KGn`: new KG, if it is empty it will be equal to original evaluated from mesh.
+
