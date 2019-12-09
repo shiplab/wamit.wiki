@@ -23,7 +23,7 @@ ship.props(T=[], KGn=[])
 
 Optional Inputs:
 * `T`: new draft, if it is empty or greater than Depth it will be equal to depth.
-* `KGn`: new KG, if it is empty it will be equal to original evaluated from mesh.
+* `KGn`: new KG, if it is empty it will be equal to original KG evaluated from the mesh.
 
 ## Scale GDF
 
@@ -38,5 +38,5 @@ Necessary inputs:
 
 Optional inputs:
 * `T`: new draft, if it is empty or greater than Depth it will be equal to depth.
-* `KGn`: new KG, if it is empty it will be equal to original evaluated from mesh.
+* `KGn`: new KG, if it is empty it will be equal to original KG evaluated from the mesh.
 
