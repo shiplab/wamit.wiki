@@ -31,7 +31,7 @@ Optional Inputs:
 ship.gdf_scale(Lf, Bf, Df, T=[], KG=[])
 ```
 
-Obligatory inputs:
+Required inputs:
 * `Lf`: Final length
 * `Bf`: Final Beam
 * `Df`: Final Depth
@@ -45,7 +45,7 @@ Optional inputs:
 ship.gdf_write(self, gdf_out, path_out=[], LWL_rhino=False)
 ```
 
-Obligatory inputs:
+Required inputs:
 * `gdf_out`: name of gdf file. Example: `ship2.gdf`
 
 Optional inputs:
@@ -57,7 +57,7 @@ Optional inputs:
 ```python
 ship.export_low_order_tri(self, gdf_out, path_out=[])
 ```
-Obligatory inputs:
+Required inputs:
 * `gdf_out`: name of gdf file. Example: `ship2.gdf`
 
 Optional inputs:
